@@ -115,4 +115,5 @@ Always make a backup before installing.
 - About Android: [Android](https://en.wikipedia.org/wiki/Android_(operating_system))
 - About Root: [Rooting](https://en.wikipedia.org/wiki/Rooting_(Android))
 - About Google Play Services: [GMS](https://en.wikipedia.org/wiki/Google_Play_Services)
+- Installing Magisk: [Installing Magisk](https://github.com/rebangkkuser/SimplePixel/wiki/InstallMagisk)
 ```
