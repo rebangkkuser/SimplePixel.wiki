@@ -47,7 +47,7 @@ It does **NOT** heavily modify core system files.
 
 - Architecture: arm64-v8a
 - Minimum Android version: Android 10 (API 29+)
-- Recommended: Stock-based ROMs
+- Recommended: Vanilla Custom ROMs with GApps Core Installed via ADB Sideload (recommended:MindTheGApps)
 
 ---
 
